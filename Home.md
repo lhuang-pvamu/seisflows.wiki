@@ -1,6 +1,4 @@
-Welcome to the seisflows wiki!
-
-run
+Clone specfem and seisflows into the same directory:
 
 git clone https://github.com/geodynamics/specfem2d
 
