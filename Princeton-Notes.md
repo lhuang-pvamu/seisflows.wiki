@@ -11,9 +11,9 @@ return -wadj
 To change to acoustic, replace proc****_vs.bin with all 0's.
 
 In Par_file:
-* Change seismotype to 4
-* Change the 5th parameter in the nbmodels line to 0
+* Change seismotype to 4 (from 1 for Elastic)
+* Change the 5th parameter in the nbmodels line to 0 (is nonzero for Elastic)
 
 In parameters.py:
-* change to MATERIALS="Acoustic"
-* change to CHANNELS="p"
+* change to MATERIALS="Acoustic" from "Elastic"
+* change to CHANNELS="p" from "xz"
