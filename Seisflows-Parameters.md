@@ -29,7 +29,6 @@ Seisflows has 6 modules: optimize, postprocess, preprocess, solver, system and w
 ## Preprocess parameters
 * MISFIT
 * BACKPROJECT
-* NORMALIZE
 * FORMAT
 * FLIP_SIGN
 * FILTER
@@ -42,16 +41,20 @@ Seisflows has 6 modules: optimize, postprocess, preprocess, solver, system and w
     * FREQ
 * MUTE 
   * MuteEarlyArrivals
-    * MUTE_EARLY_ARRIVALS_SLOPE
+    * MUTE_EARLY_ARRIVALS_SLOPE (must be > 0)
     * MUTE_EARLY_ARRIVALS_CONST
   * MuteLateArrivals
-    * MUTE_LATE_ARRIVALS_SLOPE
+    * MUTE_LATE_ARRIVALS_SLOPE (must be > 0)
     * MUTE_LATE_ARRIVALS_CONST
   * MuteShortOffsets
-    * MUTE_SHORT_OFFSETS_DIST
+    * MUTE_SHORT_OFFSETS_DIST (must be > 0)
   * MuteLongOffsets
-    * MUTE_LONG_OFFSETS_DIST
-
+    * MUTE_LONG_OFFSETS_DIST (must be > 0)
+* NORMALIZE
+  * NormalizeEventsL1
+  * NormalizeEventsL2
+  * NormalizeTracesL1
+  * NormalizeTracesL2
 ## Solver parameters
 
 ## System parameters
