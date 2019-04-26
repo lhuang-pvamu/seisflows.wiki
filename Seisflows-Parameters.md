@@ -48,9 +48,9 @@ Seisflows has 6 modules: optimize, postprocess, preprocess, solver, system and w
     * MUTE_LATE_ARRIVALS_SLOPE
     * MUTE_LATE_ARRIVALS_CONST
   * MuteShortOffsets
+    * MUTE_SHORT_OFFSETS_DIST
   * MuteLongOffsets
-* MUTE_SHORT_OFFSETS_DIST
-* MUTE_LONG_OFFSETS_DIST
+    * MUTE_LONG_OFFSETS_DIST
 
 ## Solver parameters
 
