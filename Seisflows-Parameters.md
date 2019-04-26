@@ -79,16 +79,16 @@ Recently, changes have been made so NT, DT and F0 pull data from the Par_file an
 * MULTIPLES, if present and True, sets absorbtop in the Par_file to .false. or vice versa. If it is not set, nothing is changed.
 
 ## System
-there are numerous system classes. slurm_sm is used for running on a cluster, and a modified version of that, pvc_sm is for running on the prarieview cluster. Serial and multicore are also useful for debugging.
+There are numerous system classes. base is more of a stub that doesn't read in parameters. slurm_sm is used for running on a cluster, and a modified version of that, pvc_sm is for running on the prarieview cluster. Serial and multicore are also useful for debugging. 
 
-### Path variables
+### Paths
 * WORKDIR
 * OUTPUT
 * SCRATCH
 * SYSTEM
 * LOCAL
 
-### parameters
+### Parameters
 * pvc_sm
   * TITLE
   * WALLTIME
@@ -102,7 +102,7 @@ there are numerous system classes. slurm_sm is used for running on a cluster, an
   * NTASKMAX (maximum number of concurrent tasks)
 
 ## Workflow
-There are several workflows, but the only one currently used is for inversion
+There are several workflows, but the only one currently used is for inversion. Like system, base does not read in any parameters.
 ### Inversion
 #### Paths
 * SCRATCH
