@@ -55,8 +55,14 @@ Seisflows has 6 modules: optimize, postprocess, preprocess, solver, system and w
   * NormalizeEventsL2
   * NormalizeTracesL1
   * NormalizeTracesL2
-## Solver parameters
 
+## Solver parameters
+### Paths
+* SCRATCH
+* LOCAL
+* SOLVER
+### Parameters
+* NPROC
 ## System parameters
 
 ## Workflow parameters
