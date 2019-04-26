@@ -70,10 +70,12 @@ Seisflows has 6 modules: optimize, postprocess, preprocess, solver, system and w
 * SOLVERIO (defaults to fortran_binary if not set)
 
 ### specfem2d.py
+Recently, changes have been made so NT, DT and F0 pull data from the Par_file and are now optional. If they don't match, an assertion fails and seisflows crashes.
 * NT
 * DT
 * F0
-* MULTIPLES 
+* MULTIPLES, if present and True, sets absorbtop in the Par_file to .false. or vice versa. If it is not set, nothing is changed.
+
 ## System parameters
 
 ## Workflow parameters
