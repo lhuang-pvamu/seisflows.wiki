@@ -57,12 +57,21 @@ Seisflows has 6 modules: optimize, postprocess, preprocess, solver, system and w
   * NormalizeTracesL2
 
 ## Solver parameters
-### Paths
+### base.py
+#### Paths 
 * SCRATCH
 * LOCAL
 * SOLVER
-### Parameters
+* SPECFEM_BIN
+* SPECFEM_DATA
+
+#### Parameters
 * NPROC
+* SOLVERIO (defaults to fortran_binary if not set)
+
+### specfem2d.py
+* NT
+* DT
 ## System parameters
 
 ## Workflow parameters
