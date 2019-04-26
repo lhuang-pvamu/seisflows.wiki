@@ -15,6 +15,7 @@ Seisflows has 6 modules: optimize, postprocess, preprocess, solver, system and w
 * LBFGSMEM
 * LBFGSMAX
 * LBFGSTHRESH
+
 ### NLCG
 * Linesearch (overwrites base)
 * NLCGMAX
@@ -22,6 +23,8 @@ Seisflows has 6 modules: optimize, postprocess, preprocess, solver, system and w
 
 
 ## Postprocess parameters
+* SMOOTH
+* MASK
 
 ## Preprocess parameters
 
