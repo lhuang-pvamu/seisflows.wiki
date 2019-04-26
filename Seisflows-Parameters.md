@@ -40,14 +40,15 @@ Seisflows has 6 modules: optimize, postprocess, preprocess, solver, system and w
     - FREQ
   - Highpass
     - FREQ
-* MUTE ['MuteEarlyArrivals',
-        'MuteLateArrivals',
-        'MuteShortOffsets',
-        'MuteLongOffsets']
-* MUTE_EARLY_ARRIVALS_SLOPE
-* MUTE_EARLY_ARRIVALS_CONST
-* MUTE_LATE_ARRIVALS_SLOPE
-* MUTE_LATE_ARRIVALS_CONST
+* MUTE 
+  - MuteEarlyArrivals
+    * MUTE_EARLY_ARRIVALS_SLOPE
+    * MUTE_EARLY_ARRIVALS_CONST
+  - MuteLateArrivals
+    * MUTE_LATE_ARRIVALS_SLOPE
+    * MUTE_LATE_ARRIVALS_CONST
+  - MuteShortOffsets
+  - MuteLongOffsets
 * MUTE_SHORT_OFFSETS_DIST
 * MUTE_LONG_OFFSETS_DIST
 
