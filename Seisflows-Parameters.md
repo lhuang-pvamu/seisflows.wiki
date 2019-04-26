@@ -1,5 +1,7 @@
 # Overview
-Seisflows has 6 modules: optimize, postprocess, preprocess, solver, system and workflow. These are organized in to directories. They all have a base class in base.py, and with the exception of preprocess and postprocess, they have other files for different configurations.
+Seisflows has 6 modules: optimize, postprocess, preprocess, solver, system and workflow. These are organized in to directories. They all have a base class in base.py, and with the exception of preprocess and postprocess, they have other files for different configurations. 
+
+Additionally, there is a "tools" directory and a "plugins" directory that contain code used in other parts of the project, including the scripts like plotgll.
 
 ## Optimize
 ### Base
