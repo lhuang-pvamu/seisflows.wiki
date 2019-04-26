@@ -33,17 +33,16 @@ Seisflows has 6 modules: optimize, postprocess, preprocess, solver, system and w
 * NORMALIZE
 * FILTER
 * FLIP_SIGN
-* MUTE['MuteEarlyArrivals',
-       'MuteLateArrivals',
-       'MuteShortOffsets',
-       'MuteLongOffsets']
+* MUTE ['MuteEarlyArrivals',
+        'MuteLateArrivals',
+        'MuteShortOffsets',
+        'MuteLongOffsets']
 * MUTE_EARLY_ARRIVALS_SLOPE
 * MUTE_EARLY_ARRIVALS_CONST
 * MUTE_LATE_ARRIVALS_SLOPE
 * MUTE_LATE_ARRIVALS_CONST
 * MUTE_SHORT_OFFSETS_DIST
 * MUTE_LONG_OFFSETS_DIST
-* 
 
 ## Solver parameters
 
