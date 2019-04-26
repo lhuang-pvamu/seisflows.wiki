@@ -77,5 +77,20 @@ Recently, changes have been made so NT, DT and F0 pull data from the Par_file an
 * MULTIPLES, if present and True, sets absorbtop in the Par_file to .false. or vice versa. If it is not set, nothing is changed.
 
 ## System parameters
+there are numerous system classes. slurm_sm is used for running on a cluster, and a modified version of that, pvc_sm is for running on the prarieview cluster. Serial and multicore are also useful for debugging.
+
+### Path variables
+* WORKDIR
+* OUTPUT
+* SCRATCH
+* SYSTEM
+* LOCAL
+
+### parameters
+* TITLE
+* NTASK
+* NPROC
+* MPIEXEC
+
 
 ## Workflow parameters
