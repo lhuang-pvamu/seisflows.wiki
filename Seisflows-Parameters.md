@@ -39,12 +39,15 @@ Additionally, there is a "tools" directory and a "plugins" directory that contai
 
 ## Optimize
 ### base.py
+#### Parameters
 * LINESEARCH
 * PRECOND
 * STEPCOUNTMAX
 * STEPLENINIT
 * STEPLENMAX
-* OPTIMIZE
+
+#### Path
+* OPTIMIZE: (optional) the location of temporary optimizer files. If not specified, $SCRATCH/optimize is used
 
 ### LBFGS.py
 * LINESEARCH (overwrites base)
