@@ -3,27 +3,6 @@ Seisflows has 6 modules: optimize, postprocess, preprocess, solver, system and w
 
 Additionally, there is a "tools" directory and a "plugins" directory that contain code used in other parts of the project, including the scripts like plotgll.
 
-## Optimize
-### Base
-* LINESEARCH
-* PRECOND
-* STEPCOUNTMAX
-* STEPLENINIT
-* STEPLENMAX
-* OPTIMIZE
-
-### LBFGS
-* LINESEARCH (overwrites base)
-* LBFGSMEM
-* LBFGSMAX
-* LBFGSTHRESH
-
-### NLCG
-* Linesearch (overwrites base)
-* NLCGMAX
-* NLCGTHRESH
-
-
 ## Postprocess
 * SMOOTH
 * MASK
@@ -57,6 +36,27 @@ Additionally, there is a "tools" directory and a "plugins" directory that contai
   * NormalizeEventsL2
   * NormalizeTracesL1
   * NormalizeTracesL2
+
+## Optimize
+### base.py
+* LINESEARCH
+* PRECOND
+* STEPCOUNTMAX
+* STEPLENINIT
+* STEPLENMAX
+* OPTIMIZE
+
+### LBFGS.py
+* LINESEARCH (overwrites base)
+* LBFGSMEM
+* LBFGSMAX
+* LBFGSTHRESH
+
+### NLCG.py
+* Linesearch (overwrites base)
+* NLCGMAX
+* NLCGTHRESH
+
 
 ## Solver parameters
 ### base.py
