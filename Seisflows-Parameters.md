@@ -72,6 +72,8 @@ Seisflows has 6 modules: optimize, postprocess, preprocess, solver, system and w
 ### specfem2d.py
 * NT
 * DT
+* F0
+* MULTIPLES 
 ## System parameters
 
 ## Workflow parameters
