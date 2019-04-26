@@ -33,22 +33,22 @@ Seisflows has 6 modules: optimize, postprocess, preprocess, solver, system and w
 * FORMAT
 * FLIP_SIGN
 * FILTER
-  - Bandpass
-    - FREQMIN
-    - FREQMAX
-  - Lowpass
-    - FREQ
-  - Highpass
-    - FREQ
+  * Bandpass
+    * FREQMIN
+    * FREQMAX
+  * Lowpass
+    * FREQ
+  * Highpass
+    * FREQ
 * MUTE 
-  - MuteEarlyArrivals
+  * MuteEarlyArrivals
     * MUTE_EARLY_ARRIVALS_SLOPE
     * MUTE_EARLY_ARRIVALS_CONST
-  - MuteLateArrivals
+  * MuteLateArrivals
     * MUTE_LATE_ARRIVALS_SLOPE
     * MUTE_LATE_ARRIVALS_CONST
-  - MuteShortOffsets
-  - MuteLongOffsets
+  * MuteShortOffsets
+  * MuteLongOffsets
 * MUTE_SHORT_OFFSETS_DIST
 * MUTE_LONG_OFFSETS_DIST
 
