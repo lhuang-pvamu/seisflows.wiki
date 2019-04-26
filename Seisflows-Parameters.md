@@ -27,6 +27,12 @@ Seisflows has 6 modules: optimize, postprocess, preprocess, solver, system and w
 * MASK
 
 ## Preprocess parameters
+* MISFIT
+* BACKPROJECT
+* FORMAT
+* NORMALIZE
+* MUTE
+* FILTER
 
 ## Solver parameters
 
