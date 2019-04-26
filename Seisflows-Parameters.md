@@ -100,3 +100,24 @@ there are numerous system classes. slurm_sm is used for running on a cluster, an
   * NTASKMAX (maximum number of concurrent tasks)
 
 ## Workflow parameters
+### Inversion
+#### Paths
+* SCRATCH
+* LOCAL
+* FUNC
+* GRAD
+* HESS
+* OPTIMIZE
+* DATA
+* MODEL_INIT
+* OUTPUT
+
+#### Parameters
+* BEGIN
+* END
+* SAVEMODEL
+* SAVEGRADIENT
+* SAVEKERNELS
+* SAVETRACES
+* SAVERESIDUALS
+
