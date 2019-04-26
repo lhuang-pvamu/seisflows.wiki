@@ -87,10 +87,16 @@ there are numerous system classes. slurm_sm is used for running on a cluster, an
 * LOCAL
 
 ### parameters
-* TITLE
-* NTASK
-* NPROC
-* MPIEXEC
-
+* pvc_sm
+  * TITLE
+  * WALLTIME
+  * NTASK (number of tasks)
+  * NPROC (number of cores per task)
+  * MPIEXEC (is empty by default)
+* muilticore
+  * NTASK
+  * NPROC
+  * NPROCMAX (number of available cores)
+  * NTASKMAX (maximum number of concurrent tasks)
 
 ## Workflow parameters
