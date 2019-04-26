@@ -102,6 +102,7 @@ there are numerous system classes. slurm_sm is used for running on a cluster, an
   * NTASKMAX (maximum number of concurrent tasks)
 
 ## Workflow
+There are several workflows, but the only one currently used is for inversion
 ### Inversion
 #### Paths
 * SCRATCH
