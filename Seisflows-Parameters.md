@@ -84,26 +84,26 @@ There are numerous system classes.  slurm_sm is used for running on a cluster, a
 ### base.py
 Base is more of a stub that doesn't read in parameters.
 
-### pvc_sm
+### pvc_sm.py
 * TITLE
 * WALLTIME
 * NTASK (number of tasks)
 * NPROC (number of cores per task)
 * MPIEXEC (is empty by default)
 
-### muilticore
+### muilticore.py
 * NTASK
 * NPROC
 * NPROCMAX (number of available cores)
 * NTASKMAX (maximum number of concurrent tasks)
 
 #### Paths 
+Multicore, serial and pvc_sm all read in these path variables:
 * WORKDIR
 * OUTPUT
 * SCRATCH
 * SYSTEM
 * LOCAL
-
 
 ## Workflow
 There are several workflows, but the only one currently used is for inversion. 
