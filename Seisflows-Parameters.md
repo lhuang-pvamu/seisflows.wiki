@@ -79,31 +79,38 @@ Recently, changes have been made so NT, DT and F0 pull data from the Par_file an
 * MULTIPLES, if present and True, sets absorbtop in the Par_file to .false. or vice versa. If it is not set, nothing is changed.
 
 ## System
-There are numerous system classes. base is more of a stub that doesn't read in parameters. slurm_sm is used for running on a cluster, and a modified version of that, pvc_sm is for running on the prarieview cluster. Serial and multicore are also useful for debugging. 
+There are numerous system classes.  slurm_sm is used for running on a cluster, and a modified version of that, pvc_sm is for running on the prarieview cluster. Serial and multicore are also useful for debugging. 
 
-### Paths
+### base.py
+Base is more of a stub that doesn't read in parameters.
+
+###pvc_sm
+* TITLE
+* WALLTIME
+* NTASK (number of tasks)
+* NPROC (number of cores per task)
+* MPIEXEC (is empty by default)
+
+### muilticore
+* NTASK
+* NPROC
+* NPROCMAX (number of available cores)
+* NTASKMAX (maximum number of concurrent tasks)
+
+#### Paths 
 * WORKDIR
 * OUTPUT
 * SCRATCH
 * SYSTEM
 * LOCAL
 
-### Parameters
-* pvc_sm
-  * TITLE
-  * WALLTIME
-  * NTASK (number of tasks)
-  * NPROC (number of cores per task)
-  * MPIEXEC (is empty by default)
-* muilticore
-  * NTASK
-  * NPROC
-  * NPROCMAX (number of available cores)
-  * NTASKMAX (maximum number of concurrent tasks)
 
 ## Workflow
-There are several workflows, but the only one currently used is for inversion. Like system, base does not read in any parameters.
-### Inversion
+There are several workflows, but the only one currently used is for inversion. 
+
+### base.py
+Like system, base does not read in any parameters.
+### inversion.py
 #### Paths
 * SCRATCH
 * LOCAL
