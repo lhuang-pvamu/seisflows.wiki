@@ -1,7 +1,7 @@
 # Overview
 Seisflows has 6 modules: optimize, postprocess, preprocess, solver, system and workflow. These are organized in to directories. They all have a base class in base.py, and with the exception of preprocess and postprocess, they have other files for different configurations.
 
-## Optimize parameters
+## Optimize
 ### Base
 * LINESEARCH
 * PRECOND
@@ -22,11 +22,11 @@ Seisflows has 6 modules: optimize, postprocess, preprocess, solver, system and w
 * NLCGTHRESH
 
 
-## Postprocess parameters
+## Postprocess
 * SMOOTH
 * MASK
 
-## Preprocess parameters
+## Preprocess
 * MISFIT
 * BACKPROJECT
 * FORMAT
@@ -76,7 +76,7 @@ Recently, changes have been made so NT, DT and F0 pull data from the Par_file an
 * F0
 * MULTIPLES, if present and True, sets absorbtop in the Par_file to .false. or vice versa. If it is not set, nothing is changed.
 
-## System parameters
+## System
 there are numerous system classes. slurm_sm is used for running on a cluster, and a modified version of that, pvc_sm is for running on the prarieview cluster. Serial and multicore are also useful for debugging.
 
 ### Path variables
@@ -99,7 +99,7 @@ there are numerous system classes. slurm_sm is used for running on a cluster, an
   * NPROCMAX (number of available cores)
   * NTASKMAX (maximum number of concurrent tasks)
 
-## Workflow parameters
+## Workflow
 ### Inversion
 #### Paths
 * SCRATCH
