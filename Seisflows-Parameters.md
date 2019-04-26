@@ -5,7 +5,7 @@ Additionally, there is a "tools" directory and a "plugins" directory that contai
 
 ## Postprocess
 * SMOOTH
-* MASK
+* MASK: If MASK is set, then the location of the MASK must be set in the paths.py
 
 ## Preprocess
 * MISFIT
@@ -75,7 +75,7 @@ Additionally, there is a "tools" directory and a "plugins" directory that contai
 * SOLVERIO (defaults to fortran_binary if not set)
 
 ### specfem2d.py
-Recently, changes have been made so NT, DT and F0 pull data from the Par_file and are now optional. If they don't match, an assertion fails and seisflows crashes.
+Recently, changes have been made so NT, DT and F0 pull data from the Par_file and are now optional. They are now optional in parameters.py, but if they don't match, an assertion fails and seisflows crashes. 
 * NT
 * DT
 * F0
